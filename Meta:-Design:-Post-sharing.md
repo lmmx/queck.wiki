@@ -11,7 +11,7 @@ The ideal way to share entered notes would be like Indie Web but embedded:
 
 ### The point being:
 
-- Pocket is gloss not scholial
+- _Pocket_ (not to mention Flynx, etc.) is [gloss](https://en.m.wikipedia.org/wiki/Gloss_(annotation)) annotation not scholial
   - this is both recommender and thought processor
     - build up own linked wiki:
       - rather than character limit, same benefit and 
