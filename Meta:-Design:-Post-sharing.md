@@ -11,8 +11,9 @@ The ideal way to share entered notes would be like Indie Web but embedded:
 
 ### The point being:
 
-- _Pocket_ (not to mention Flynx, etc.) is [gloss](https://en.m.wikipedia.org/wiki/Gloss_(annotation)) annotation not scholial
-  - this is both recommender and thought processor
+- _Pocket_ (not to mention Flynx, etc.) is [gloss](https://en.m.wikipedia.org/wiki/Gloss_(annotation)) annotation not [scholial](https://en.wikipedia.org/wiki/Scholia)
+  - proposal here is both recommender and thought processor
+    - NB: this concept is an extension of [permut.co](https://github.com/copermut/wiki)
     - build up own linked wiki:
       - rather than character limit, same benefit and 
 
