@@ -25,7 +25,7 @@ The ideal way to store notes would be:
       - may clarify:
         - ability to rearrange grammar
         - underlying structure of argument
-          - see also: [permut.co](https://github.com/lmmx/copermut/wiki) :: Pascal's order <sup>`TODO:upload`</sup>
+          - see also: [permut.co](https://github.com/lmmx/copermut/wiki) :: [[Pascal's order]] ([proposed](https://github.com/lmmx/copermut/wiki/Meta%3A-Proposed-Wiki-pages/)) <sup>`TODO:upload`</sup>
 
 - `PROPOSAL` - ability to pull in data from other queck [markdown Wiki] notebooks <sup>`TODO:rename`</sup>
   - linked Wiki concept, pull in [textual but linked] content from a storage position/another context
