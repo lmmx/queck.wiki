@@ -41,7 +41,7 @@ The ideal way to store notes would be:
     - could infer OR user interface OR _happy medium_
       - note: 'medium' pun, as in 'interpreter of inscrutable signs' in the text
 
-- drag and drop functionality
+- __drag and drop functionality__
   - drop the node (text/image box) onto hovering queck bubble (Android, as on Messenger/Flynx/Android N(?)
     - for voice entry, tap bubble (& hold for _The Sims_-esque entry mode select)
       - as seen in [Material design] OmniNotes new note entry button
