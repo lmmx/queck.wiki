@@ -1,6 +1,3 @@
----
-layout: egg
----
 egg|shell
 ---|---
 |
