@@ -2,8 +2,8 @@
   - for the benefit of participants
     - [[feedback]]
 
-1. Things cope with chaos
-- CONCEALED (and invisible) indicators of history are used to {interpret complex systems}
+1. Things (systems, people) cope with chaos
+- __concealed__ (and invisible) indicators of history are used to {interpret complex systems}
 3. Values are not (necessarily) conventional wisdoms of the dominant group
   - e.g. lines will be discarded in anticipation of their uselessness
   - attempts to sort alphabetically will be subverted
