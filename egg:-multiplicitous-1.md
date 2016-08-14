@@ -1,3 +1,5 @@
+{{ Zone: Wiki }} (100%)
+
 egg|shell
 ---|---
 https://en.wikipedia.org/wiki/Hund%27s_rules | Hund's rules - Wikipedia, the free encyclopedia
