@@ -7,3 +7,5 @@
   - e.g. (totally trivial case) {{TODO:XYZ}} to <sup>`TODO:XYZ`</sup>
     - or whichever suits particular presentation medium - without need to bung in Javascript etc.
     - potentially have logical safeguards: see [permut :: Miller Static Analysis](http://permut.co/Miller-static-analysis/)
+
+- emphasising the path structure and stepwise elements of thought development clarifies the inroads, openings, etc. for others and for revisiting in future / non-monotonic<sup>?</sup> (interrupted) work
