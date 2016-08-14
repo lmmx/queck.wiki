@@ -1,3 +1,7 @@
+```yaml
+redirect-from: notation
+```
+
 {{TODO:revisit}}
 {{TODO:explain}}
 
