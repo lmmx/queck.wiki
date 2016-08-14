@@ -1,7 +1,7 @@
 ```
 Ingredients:
 = = = = = =
-{{ Zone: Wiki }} (100%)
+{{ Zone: source: Wiki }} (100%)
 ```
 
 egg|shell
