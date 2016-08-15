@@ -1,3 +1,5 @@
+egg|shell
+---|---
 http://stackoverflow.com/questions/31407332/how-to-process-a-github-webhook-payload-in-jenkins | json - How to process a github webhook payload in Jenkins? - Stack Overflow
 https://gist.github.com/gjtorikian/5171861 | Sample Payload from GitHub WebHook
 http://putsreq.com/ | PutsReq
