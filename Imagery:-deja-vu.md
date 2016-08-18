@@ -6,4 +6,6 @@
 ## System body plan
 
 - Note that in some systems, deja vu is made inevitable and thus its validity is left meaningless except for... one party in the position usually - though uncertainty redoubled in all likelihood
-  - finds its zenith in the two generals' problem
+  - finds its zenith in the [[two generals' problem]]
+
+`TODO:formulate a state map that isn't impossible to prove solvable`
