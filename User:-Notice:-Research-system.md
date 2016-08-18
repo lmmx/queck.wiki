@@ -11,3 +11,4 @@
   - `...` + space will give `…` [_i.e._: `UnicodeChar:2026`] without a space
     - ∴ double tap if space desired
   - highlights cannot be saved other than in the viewer: _optical effects available_
+  - title case, Pascal case, etc. are all deliberate
