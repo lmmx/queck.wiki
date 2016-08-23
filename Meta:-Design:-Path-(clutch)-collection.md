@@ -1,0 +1,1 @@
+See development note in `natlog/nat` :: [Proposal: Path collection](https://github.com/natlog/nat/wiki/Proposal:-Path-collection)
