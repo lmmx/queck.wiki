@@ -1,0 +1,3 @@
+-article:ed
+-qmd⠶{"""🤔💭RE: sci. text editors/web design, ‘reassigning sets’［arbitrary blocks on Unicode BMP https://en.wikipedia.org/wiki/Plane_%28Unicode%29］⇢ more expressive cf. keyboard?
+-"""
